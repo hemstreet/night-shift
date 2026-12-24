@@ -47,3 +47,6 @@ the known weak spots.
 Made with [three.js](https://threejs.org) ([MIT licence](public/licences.txt), published with the game). Every model, picture and sound in the game is made in code.
 
 Its sister game: [Snowball of Doom](https://hemstreet.github.io/sleigh-the-horde/) ([code](https://github.com/hemstreet/sleigh-the-horde)).
+
+## Licence
+[MIT](LICENSE). Use it, change it, share it: just keep the copyright notice, so people know where it came from.
