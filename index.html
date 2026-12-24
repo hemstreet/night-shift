@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0b0d0f" />
+    <link rel="icon" href="data:," />
+    <title>Sleigh the Horde: Night Shift</title>
+    <meta
+      name="description"
+      content="Three elves, one loading dock and a gingerbread horde. Give the orders, press GO, watch it go wrong. An early test version."
+    />
+    <meta property="og:title" content="Sleigh the Horde: Night Shift" />
+    <meta
+      property="og:description"
+      content="Three elves, one loading dock and a gingerbread horde. Give the orders, press GO, watch it go wrong. An early test version."
+    />
+    <meta property="og:image" content="https://hemstreet.github.io/night-shift/preview.jpg" />
+    <meta property="og:url" content="https://hemstreet.github.io/night-shift/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="room"></canvas>
+      <div id="lens"></div>
+      <div id="badges"></div>
+      <div id="tags"></div>
+      <div id="finger" hidden><i></i></div>
+      <header>
+        <div id="title"></div>
+        <div id="message"></div>
+      </header>
+      <button id="pause" type="button" aria-label="Pause"><i></i><i></i></button>
+      <div id="shout" hidden></div>
+      <footer>
+        <div id="cards"></div>
+        <div id="buttons">
+          <button id="undo" class="small-button" type="button" hidden>Undo</button>
+          <button id="clear" class="small-button" type="button" hidden>Clear</button>
+          <button id="stop" class="small-button" type="button" hidden>Stop</button>
+          <button id="go" type="button">GO</button>
+          <button id="signal" type="button" hidden>GO</button>
+          <button id="fast" type="button" aria-label="Faster" hidden>Faster</button>
+        </div>
+      </footer>
+      <div id="sheet" hidden></div>
+      <div id="turn">Turn your phone upright.</div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
